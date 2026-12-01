@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>DiskAtlas</AssemblyName>
+    <Version>0.1.0</Version>
+    <ApplicationIcon>Assets/DiskAtlas.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup><Compile Remove="Checks/**/*.cs" /></ItemGroup>
+  <ItemGroup><Resource Include="Assets/DiskAtlas.ico" /></ItemGroup>
+</Project>

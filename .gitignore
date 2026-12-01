@@ -1,0 +1,17 @@
+bin/
+obj/
+/dist/
+/release/
+/.vs/
+.agents/
+.codex/
+.codebase-memory/
+*.user
+*.lnk
+*.log
+*.jsonl
+*.pdb
+AGENTS.md
+CLAUDE.md
+*.md
+!/README.md
